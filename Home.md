@@ -1,0 +1,23 @@
+# Server Authentication
+
+Available commands:
+- register
+- login
+- changepassword
+- forcechangepassword
+
+### Registering
+Type the ``register`` command followed by a ``password``
+> /register supersecret123
+
+### Login in
+To login you need to have account registered, if you have just type the ``login`` command followed by the ``password`` you used in the register, if you forget what your password tell any admin to use the forcechangepassword command to change your password
+> /login supersecret123
+
+### Changing password
+Changing password is quite simply, you need to be already login in to change the password, type the ``changepassword`` command followed by the new ``password`` you want to change it
+> /changepassword supersecret321
+
+### Admin changing password
+If a player lost the account password and cannot login in, the admin can use the command ``forcechangepassword`` followed by the ``player name`` and the new ``password`` to force changing the password
+> /forcechangepassword supersecret321
