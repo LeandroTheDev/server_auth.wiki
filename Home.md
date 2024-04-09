@@ -7,7 +7,7 @@ Available commands:
 - forcechangepassword
 
 ### Registering
-Once you joined for the server you can type the ``register`` command followed by a ``password`` if you dont have any account yet
+Once you joined on the server you can type the ``register`` command followed by a ``password`` if you dont have any account yet
 > /register supersecret123
 
 ### Login in
