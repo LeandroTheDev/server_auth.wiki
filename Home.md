@@ -1,5 +1,5 @@
 # Server Authentication
-You can change settings in [configurations](https://github.com/LeandroTheDev/server_auth/wiki/Configurations) section
+You can view settings in [configurations](https://github.com/LeandroTheDev/server_auth/wiki/Configurations) section
 
 Available commands:
 - register
