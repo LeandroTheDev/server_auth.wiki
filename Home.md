@@ -12,7 +12,7 @@ Once you joined on the server you can type the ``register`` command followed by 
 > /register supersecret123
 
 ### Login in
-To login you need to have account registered, if you have just type the ``login`` command followed by the ``password`` you used in the register, if you forget what your password tell any admin to use the ``forcechangepassword`` command to change your password
+To login you need to have account registered, if you have, just type the ``login`` command followed by the ``password`` you used in the register, if you forget what your password tell any admin to use the ``forcechangepassword`` command to change your password
 > /login supersecret123
 
 ### Changing password
