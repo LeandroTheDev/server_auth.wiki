@@ -20,5 +20,5 @@ Changing password is quite simply, you need to be already login in to change the
 > /changepassword supersecret321
 
 ### Admin changing password
-If a player lost the account password and cannot login in, the admin can use the command ``forcechangepassword`` followed by the ``player name`` and the new ``password`` to force changing the password
+If a player lost the account password and cannot login in, the admin can use the command ``forcechangepassword`` followed by the ``player name`` or ``player uid`` if using the secure UID authentication and the new ``password`` to force changing the password
 > /forcechangepassword playername supersecret321
